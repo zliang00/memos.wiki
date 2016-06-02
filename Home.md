@@ -39,6 +39,7 @@ ${FOO%%.*}
 ```
 FOR /D %A IN (foo\baa\Temp\*) DO rmdir /S /Q "%A"
 ```
+batchファイルの中なら %%A にする
 
 # HTMLとか
 * 改ページ
