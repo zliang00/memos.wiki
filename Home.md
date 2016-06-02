@@ -35,7 +35,7 @@ ${FOO%%.*}
 ```
 
 # batch関係
-* ディレクトリも削除bat:
+* ディレクトリも削除bat
 ```
 FOR /D %A IN (foo\baa\Temp\*) DO rmdir /S /Q "%A"
 ```
