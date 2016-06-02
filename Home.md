@@ -1,3 +1,4 @@
+# shell関係
 * remoteの自homeをこっちにまるっとバックアップ
 ```
 rsync -a -e ssh remote-IP:/home/myname /home/myname
@@ -5,7 +6,7 @@ rsync -a -e ssh remote-IP:/home/myname /home/myname
 
 * CPUとかメモリとかが書いてある
 ```
-less /proc/cpuinfo, /proc/meminfo
+less /proc/cpuinfo /proc/meminfo
 ```
 
 * エンディアンとか気にしない
@@ -31,5 +32,17 @@ ${FOO##*/}
 * 拡張子ばっさり
 ```
 ${FOO%%.*} 
+```
+
+# batch関係
+* ディレクトリも削除bat:
+```
+FOR /D %A IN (foo\baa\Temp\*) DO rmdir /S /Q "%A"
+```
+
+# HTMLとか
+* 改ページ
+```
+<hr style="page-break-after: always;">
 ```
 
