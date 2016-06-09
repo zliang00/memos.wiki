@@ -41,6 +41,17 @@ FOR /D %A IN (foo\baa\Temp\*) DO rmdir /S /Q "%A"
 ```
 batchファイルの中なら %%A にする
 
+* ディレクトリを掘るバッチファイル
+```
+SET DIR=c:\temp
+FOR %%V IN ( AA BB CC ) DO (
+  FOR %%F IN ( %DIR%\%%V\* ) DO (
+    @REM %%F：フルパス、%%~nF：ファイル名のみ
+    echo %%~nF
+  )
+)
+```
+
 # HTMLとか
 * 改ページ
 ```
